@@ -25,9 +25,9 @@
 2.3.1 [[Colagem e ajuste|Colagem e ajuste]]
 
 2.4. [[Corte Laser|Corte Laser]]   
-2.4.1 [[Preparação dos arquivos|Preparação dos arquivos]]
-2.4.2 [[Corte Teste|Corte Teste]]
-2.4.3 [[Corte Final|Corte Final]]
+2.4.1 [[Preparação dos arquivos|Preparação dos arquivos]]   
+2.4.2 [[Corte Teste|Corte Teste]]   
+2.4.3 [[Corte Final|Corte Final]]   
 
 2.5. [[Montagem e Acabamento|Montagem e Acabamento]]   
 2.5.1[[Colagem|Colagem]]   
