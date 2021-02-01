@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-### 1 [[Contextualização|Contextualização]]    
+### 1 Contextualização 
 
 1.1 [[Introdução | Introdução]]       
 
@@ -14,7 +14,7 @@
 
 1.5 [[Processos de fabricação digitais | Processos de fabricação digitais]]   
   
-### 2 [[Processos e Materiais|Processos e Materiais]]    
+### 2 Processos e Materiais   
 
 2.1 [[Materiais|Materiais]]       
 2.1.1 [[Lâminas de Madeira|Lâminas de Madeira]]    
@@ -40,4 +40,4 @@
 
 2.6 [[Orçamento|Orçamento]]   
 
-### 3 [[Conclusões|Conclusões]]      
+### 3 Conclusões      
