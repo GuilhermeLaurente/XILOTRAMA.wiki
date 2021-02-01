@@ -1,5 +1,3 @@
-# Madeira
-
 ![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/3x4-face-perfil.jpg)
 ```
 Retrato 3 x 4 – Perfil e Topo
