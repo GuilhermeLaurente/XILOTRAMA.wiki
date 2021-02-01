@@ -16,24 +16,19 @@
 2.1.1.[[Lâminas de Madeira|Lâminas de Madeira]]    
 2.1.2.[[MDF|MDF]]    
 2.1.3.[[Colas|Colas]]    
-
 2.2. [[Definição da Trama|Definição da Trama]]   
 2.2.1 [[Geração de opções|Geração de opções]]   
-2.2.2 [[Seleção das Tramas|Seleção das Tramas]]   
-
+2.2.2 [[Seleção das Tramas|Seleção das Tramas]]    
 2.3. [[Marchetaria|Marchetaria]]   
-2.3.1 [[Colagem e ajuste|Colagem e ajuste]]
-
+2.3.1 [[Colagem e ajuste|Colagem e ajuste]]   
 2.4. [[Corte Laser|Corte Laser]]   
 2.4.1 [[Preparação dos arquivos|Preparação dos arquivos]]   
 2.4.2 [[Corte Teste|Corte Teste]]   
-2.4.3 [[Corte Final|Corte Final]]   
-
+2.4.3 [[Corte Final|Corte Final]]     
 2.5. [[Montagem e Acabamento|Montagem e Acabamento]]   
 2.5.1[[Colagem|Colagem]]   
 2.5.2[[Acabamento superficial|Acabamento superficial]]      
-2.5.3[[Molduras|Molduras]]   
-
+2.5.3[[Molduras|Molduras]]     
 2.6. [[Orçamento|Orçamento]]   
 
 ### 3. [[Conclusões|Conclusões]]      
