@@ -13,8 +13,10 @@ Orientação: Prof. Dr. Dorival Campos Rossi
 
 ### Resumo
 
+O projeto Xilotrama une a técnica da marchetaria a processos de fabricação digital para, através de algoritmos generativos, reproduzir em um novo substrato as tramas feitas pelo artista Gastão Debreix.
 
 ### Palavras chave
 
+Marchetaria, Corte a laser, Surface design, Design Generativo, Processing3
 
 *** 
