@@ -14,9 +14,9 @@
 **Ocorrência:** Brasil: Amazônia, Acre, Amapá, Amazonas, Mato Grosso, Pará, Rondônia.   
 
 ### Imbuia
-**Nome científico:** _Ocotea porosa (Nees & C. Mart.) Barroso, Lauraceae._   
-**Outros nomes populares: **canela-imbuia, embuia, imbuia-amarela, imbuia-brazina, imbuia-clara, imbuia-parda, imbuia-rajada.   
-**Ocorrência:** Paraná, Rio Grande do Sul, Santa Catarina.   
+**Nome científico:** _Ocotea porosa (Nees & C. Mart.) Barroso, Lauraceae._      
+**Outros nomes populares:** canela-imbuia, embuia, imbuia-amarela, imbuia-brazina, imbuia-clara, imbuia-parda, imbuia-rajada.      
+**Ocorrência:** Paraná, Rio Grande do Sul, Santa Catarina.      
 
 ### Jequitibá
 **Nome científico:** _Cariniana legalis Kuntze_   
