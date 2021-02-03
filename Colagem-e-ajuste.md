@@ -1,0 +1,1 @@
+![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/colagem_laminas_1.jpeg)
