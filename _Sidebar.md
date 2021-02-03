@@ -15,8 +15,7 @@
 1.5 [[Processos de fabricação digitais | Processos de fabricação digitais]]   
   
 ### 2 Processos e Materiais   
-
-2.1 [[Materiais|Materiais]]       
+   
 2.1.1 [[Lâminas de Madeira|Lâminas de Madeira]]    
 2.1.2 [[MDF|MDF]]    
 2.1.3 [[Colas|Colas]]    
