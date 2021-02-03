@@ -33,7 +33,6 @@
 2.4.2 [[Corte Teste|Corte Teste]]   
 2.4.3 [[Corte Final|Corte Final]]     
 
-2.5 Montagem e Acabamento   
 2.5.1 [[Montagem|Montagem]]   
 2.5.2 [[Colagem|Colagem]]   
 2.5.3 [[Acabamento superficial|Acabamento superficial]]      
