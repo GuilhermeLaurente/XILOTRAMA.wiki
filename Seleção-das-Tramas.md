@@ -2,8 +2,9 @@ A seleção das tramas usadas no projeto, dentre todas as opções geradas, foi 
 * Contraste entre as camadas   
 As primeiras tramas a serem descartadas foram aquelas que não apresentavam contraste suficiente entre as camadas para que a diferença entre os vetores fossem percebidas. Dessa forma foram selecionadas apenas as opções onde todas as camadas são diferentes e contrastantes com relação a cor e tonalidade das madeiras sorteadas.
 * Complexidade dos vetores   
-O segundo nível de seleção das tramas produzidas pelos algoritmos
+O segundo nível de seleção das tramas produzidas pelos algoritmos buscou eliminar as opções que os vetores sorteados são muito complexos, ou seja, os vetores que possuem um número elevado de pontos e curvas. Essa etapa de seleção tem como objetivo escolher os vetores mais simples possíveis tendo em vista facilitar o processo de corte e montagem das tramas.
 * Diversidade dos vetores
+A seguir foram excluídas as tramas com vetores repetidos, tanto entre as camadas do mesmo módulo da trama quanto com relação aos outros módulos adjacentes. 
 * Semelhança com as obras originais de Gastão Debreix
 
 ![Trama 2x2 selecionada para ser produzida.](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_selecionas2x2.jpeg)
