@@ -17,3 +17,4 @@ A seguir foram excluídas as tramas com vetores repetidos, tanto entre as camada
 
 * **Semelhança com as obras originais de Gastão Debreix**
 
+![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/xilotrama_selecionada.jpg)
