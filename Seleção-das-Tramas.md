@@ -21,7 +21,7 @@ A seguir foram excluídas as tramas com vetores repetidos ou muito parecidos, ta
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_descartadas_3.jpg)
 
 
-* **Semelhança com as obras originais de Gastão Debreix**
+* **Semelhança com as obras originais de Gastão Debreix**   
 Na última fase de seleção foram escolhidas as tramas que mais se assemelham com as criadas pelo artista Gastão Debreix, em especial as tramas pintadas utilizando stencil e tinta spray, buscando simular de forma mais fidedigna possível os efeitos e texturas obtidas pelos trabalhos originais do artista.
 
 `Tramas escolhidas ao final de todas etapas de seleção.`
