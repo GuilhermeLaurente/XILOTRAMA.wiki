@@ -9,11 +9,10 @@ O segundo nível de seleção das tramas produzidas pelos algoritmos buscou elim
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_descartadas_2.jpg)
 
-* Diversidade dos vetores
+* Diversidade dos vetores   
 A seguir foram excluídas as tramas com vetores repetidos, tanto entre as camadas do mesmo módulo da trama quanto com relação aos outros módulos adjacentes. 
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_descartadas_3.jpg)
 
 * Semelhança com as obras originais de Gastão Debreix
 
-![Trama 2x2 selecionada para ser produzida.](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_selecionas2x2.jpeg)
