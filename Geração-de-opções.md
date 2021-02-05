@@ -2,14 +2,14 @@ O algoritmo desenvolvido para este projeto tem como objetivo simular o processo 
 
 ### Aleatoriedade de cores e tonalidades
 
-Afim de simular as tramas originais, foram escolhidas 8 tipos de madeiras diferentes para criar o contraste entre as camadas sobrepostas e os vetores de cada módulo da trama. As especificidades de cada madeira faz com elas tenhas cores e texturas únicas que desempenham a função das tintas usadas pelo artista nas obras que este projeto se propõe a simular.
+Assim como nas tramas originais, foram escolhidas 8 tipos de madeiras diferentes para criar o contraste entre as camadas sobrepostas e os vetores de cada módulo da trama. As especificidades de cada madeira faz com elas tenhas cores e texturas únicas que desempenham a função das tintas usadas pelo artista nas obras que este projeto se propõe a simular.
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/Madeiras.jpg)
 
 ```
-      int rand1x1_1 = int(random(1, 9));
-      PImage camada0 = TRAMAtudo[rand1x1_1];
-      image(camada0, 310, 310, l, l);
+      int posicaoLista = int(random(1, 9));
+      PImage camada0 = TRAMAcores[posicaoLista];
+      image(camada0, x, y, l, l);
 ```
 
 ### Aleatoriedade de vetores
