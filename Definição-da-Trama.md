@@ -1,5 +1,5 @@
 Tendo em vista aleatoriedade das tramas (ainda que submetida ao controle do autor), criadas e produzidas pelo artista e poeta Gastão Debreix, o projeto Xilotrama propõe-se a desenvolver um algoritmo generativo, ou seja, um código ou uma lista de passos capazes de gerar possibilidades aleatórias partindo de diretrizes definidas.
-Para isso foi utilizado o software de programação visual Processing 3
+Para isso foi utilizado o software de programação visual Processing 3.
 
 ## Processing 3
 
