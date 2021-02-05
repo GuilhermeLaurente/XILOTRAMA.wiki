@@ -12,8 +12,6 @@ O algoritmo desenvolvido para este projeto tem como objetivo simular o processo 
 
 Um dos fatores responsáveis pelo efeito obtido pelo artista é a sobreposição de diferentes camadas, assim como o contraste entre elas. Dessa forma, o código permite que o usuário controle através do mouse a quantidade de camadas sobrepostas, sendo no mínimo 1 camada e no máximo 4 camadas.
 
-![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_camadas.gif)
-
 `int numeroCamadas = int(map(mouseY, 0, displayHeight, 1, 5));`   
  
 `displayHeight` altura da tela em pixels   
@@ -22,4 +20,5 @@ Um dos fatores responsáveis pelo efeito obtido pelo artista é a sobreposição
 `int(map(mouseY, 0, displayHeight, 1, 5))` garante que o número mapeado seja um número inteiro   
 `int numeroCamadas` define a variável 'numeroCamadas' como um número inteiro
 
+![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_camadas.gif)
 
