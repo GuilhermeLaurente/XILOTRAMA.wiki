@@ -17,4 +17,6 @@ Um dos fatores responsáveis pelo efeito obtido pelo artista é a sobreposição
 
 ### Aleatoriedade de cores e tonalidades
 
+![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/Madeiras.jpg)
+
 ### Aleatoriedade de vetores
