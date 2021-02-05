@@ -14,10 +14,10 @@ Sendo assim, a primeira camada ou `camada0` é sempre definida pelo sorteio dest
       image(camada0, x, y, l, l);
 ```
 
-`int posicaoLista` define a variável 'posicaoLista' como um número inteiro    
+`int posicaoLista` define a variável `posicaoLista` como um número inteiro    
 `int(random(1, 9))` sorteia um número inteiro entre 1 e 8   
-`PImage camada0 = TRAMAcores[posicaoLista];` define a variável 'camada0' como uma imagem que recebe um "cor" dentro da lista fornecida
-`image(camada0, x, y, l, l);` executa a imagem na tela segundo a variável 'camada0' na posição x,y com as dimensões l,l
+`PImage camada0 = TRAMAcores[posicaoLista];` define a variável `camada0` como uma imagem que recebe um "cor" dentro da lista fornecida   
+`image(camada0, x, y, l, l);` executa a imagem na tela segundo a variável `camada0` na posição `x`,`y` com as dimensões `l`,`l`
 
 ### Aleatoriedade de vetores
 
@@ -37,16 +37,16 @@ Para todas as camadas além da `camada0` é sorteada uma trama dentre uma lista 
       image(camadaK, x, y, l, l);
 ```
 
-`int madeiras` define a variável 'madeiras' como um número inteiro    
+`int madeiras` define a variável `madeiras` como um número inteiro    
 `int(random(1, 9))` sorteia um número inteiro entre 1 e 8   
 
-`int vetores` define a variável 'vetores' como um número inteiro    
+`int vetores` define a variável `vetores` como um número inteiro    
 `int(random(1, 46)) * 10` sorteia um número inteiro entre 1 e 46 e multiplica por 10 para usar apenas as dezenas e centenas deixando as unidades livres para o sorteio da variável `madeiras`    
 
-`int posicaoLista` define a variável 'posicaoLista' como um número inteiro    
+`int posicaoLista` define a variável `posicaoLista` como um número inteiro    
 `vetores + madeiras` soma o sorteio da variável `vetores` com o sorteio da variável `madeiras`   
-`PImage camadaK = TRAMAvetores_cores[posicaoLista];` define a variável 'camadaK' como uma imagem entre a lista de vetores
-`image(camadaK, x, y, l, l);` executa a imagem na tela segundo a variável 'camadaK' na posição x,y com as dimensões l,l
+`PImage camadaK = TRAMAvetores_cores[posicaoLista];` define a variável `camadaK` como uma imagem entre a lista de vetores
+`image(camadaK, x, y, l, l);` executa a imagem na tela segundo a variável `camadaK` na posição `x`,`y` com as dimensões `l`,`l`
 
 ### Sobreposição de Camadas
 
@@ -55,10 +55,10 @@ Um dos fatores responsáveis pelo efeito obtido pelo artista é a sobreposição
 `int numeroCamadas = int(map(mouseY, 0, displayHeight, 1, 5));`   
  
 `displayHeight` altura da tela em pixels   
-`mouseY` variável que recebe a posição Y (altura) do ponteiro do mouse dentro da tela   
-`map(mouseY, 0, displayHeight, 1, 5)` mapeia a variável 'mouseY' do intervalo de 0 a altura da tela para o intervalo de 1 a 5   
+`mouseY` variável que recebe a posição `y` (altura) do ponteiro do mouse dentro da tela   
+`map(mouseY, 0, displayHeight, 1, 5)` mapeia a variável `mouseY` do intervalo de 0 a altura da tela para o intervalo de 1 a 5   
 `int(map(mouseY, 0, displayHeight, 1, 5))` garante que o número mapeado seja um número inteiro   
-`int numeroCamadas` define a variável 'numeroCamadas' como um número inteiro
+`int numeroCamadas` define a variável `numeroCamadas` como um número inteiro
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_camadas.gif)
 
