@@ -1,4 +1,4 @@
-O algoritmo desenvolvido para este projeto tem como objetivo simular o processo de criação dos trabalhos do artista Gastão Debreix conhecidas como tramas. Sendo assim, o código descrito toma como base 3 diretrizes principais observadas na prática do artista para gerar as opções de tramas: sobreposição de camadas, aleatoriedade de cores e tonalidades (tipos de madeiras no caso deste projeto) além de aleatoriedade dos vetores que compõe as tramas.   
+O algoritmo desenvolvido para este projeto tem como objetivo simular o processo de criação dos trabalhos do artista Gastão Debreix conhecidas como tramas. Sendo assim, o código descrito toma como base 3 diretrizes principais observadas na prática do artista para gerar as opções de tramas: sobreposição de camadas, aleatoriedade de cores e tonalidades (tipos de madeiras no caso deste projeto) além da aleatoriedade dos vetores que compõe as tramas.   
 
 ### Aleatoriedade de cores e tonalidades
 
