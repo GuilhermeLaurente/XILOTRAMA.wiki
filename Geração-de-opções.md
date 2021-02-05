@@ -6,13 +6,13 @@ Um dos fatores responsáveis pelo efeito obtido pelo artista é a sobreposição
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_camadas.gif)
 
-`     int numeroCamadas = int(map(mouseY, 0, displayHeight, 1, 5));   
-      /                  /   /    /             /   
-     /                  /   /    /             - altura da tela em pixels   
-    /                  /   /    - variável que recebe a posição Y (altura) do ponteiro do mouse dentro da tela   
-   /                  /   - mapeia a variável 'mouseY' de 0 a altura da tela para de 1 a 5   
-  /                  - garante que o número mapeado seja um número inteiro   
- - define a variável 'numeroCamadas' como um número inteiro`
+`int numeroCamadas = int(map(mouseY, 0, displayHeight, 1, 5));`   
+ 
+`displayHeight`- altura da tela em pixels   
+`mouseY`- variável que recebe a posição Y (altura) do ponteiro do mouse dentro da tela   
+`map(mouseY, 0, displayHeight, 1, 5)`- mapeia a variável 'mouseY' de 0 a altura da tela para de 1 a 5   
+`int(map(mouseY, 0, displayHeight, 1, 5))`- garante que o número mapeado seja um número inteiro   
+`int numeroCamadas = int(map(mouseY, 0, displayHeight, 1, 5));`- define a variável 'numeroCamadas' como um número inteiro
 
 
 ### Aleatoriedade de cores e tonalidades
