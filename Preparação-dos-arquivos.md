@@ -5,5 +5,7 @@ Por último, é necessário ordenar as instruções de forma que nenhuma peça s
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/cortes_todos.jpg)   
 ```
-Vetores antes (preto) e depois (colorido) de serem preparados para o corte. Sendo que nos vetores coloridos, a cor verde representa os primeiros cortes, a cor amarela os cortes seguintes e a cor vermelha os últimos cortes.
+Vetores antes (preto) e depois (colorido) de serem preparados para o corte.   
+Sendo que nos vetores coloridos, a cor verde representa os primeiros cortes,     
+a cor amarela os cortes seguintes e a cor vermelha os últimos cortes.
 ```
