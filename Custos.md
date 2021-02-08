@@ -2,8 +2,8 @@ Para a execução das tramas em marchetaria foi necessário comprar as lâminas 
 
 ```
 Quantidade | Descrição                                           | Preço Unitário (R$) | Preço Total (R$) |
-    01     | Mini Kit com 15 lâminas de madeira para marchetaria |       R$ 61,90      |     R$ 61,90     |
-           | Frete                                               |       R$ 00,00      |     R$ 00,00     |
+    01     | Mini Kit com 15 lâminas de madeira para marchetaria |       R$ 39,00      |     R$ 39,00     |
+           | Frete                                               |       R$ 22,90      |     R$ 22,90     |
     12     | Placa MDF 3 mm  - 15x15 cm                          |       R$ 02,00      |     R$ 24,00     |
     02     | Placa MDF 3 mm  - 16x16 cm                          |       R$ 02,20      |     R$ 04,40     |
     02     | Placa MDF 3 mm  - 17x32 cm                          |       R$ 02,50      |     R$ 05,00     |
