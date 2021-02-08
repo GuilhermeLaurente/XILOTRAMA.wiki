@@ -27,5 +27,11 @@ Na última fase de seleção foram escolhidas as tramas que mais se assemelham c
 `Tramas escolhidas ao final de todas etapas de seleção.`
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/xilotrama_selecionada_separadas.jpg)
 
+`Vetores sorteados em cada um dos módulos da trama`
+![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/trama_selecionada_1.jpg)
+![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/trama_selecionada_2.jpg)
+![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/trama_selecionada_3.jpg)
+![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/trama_selecionada_4.jpg)
+
 `Composição com as tramas selecionadas.`
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/xilotrama_selecionada.jpg)
