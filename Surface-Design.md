@@ -1,3 +1,7 @@
+
+
+
+
 https://www.theartleague.org/blog/2015/04/02/what-is-surface-design-its-all-around-you/
 
 https://blog.society6.com/surface-design-guide-7-things-need-know-creating-products/
