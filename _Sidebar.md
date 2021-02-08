@@ -37,7 +37,7 @@
 2.5.3 [[Acabamento superficial|Acabamento superficial]]      
 2.5.4 [[Molduras|Molduras]]     
 
-2.6 [[Orçamento|Orçamento]]   
+2.6 [[Custos|Custos]]   
 
 ### 3 [[Conclusões|Conclusões]]      
 
