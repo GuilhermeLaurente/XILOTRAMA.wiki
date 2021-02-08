@@ -18,7 +18,6 @@
    
 2.1.1 [[Lâminas de Madeira|Lâminas de Madeira]]    
 2.1.2 [[MDF|MDF]]    
-2.1.3 [[Colas|Colas]]    
 
 2.2 [[Definição da Trama|Definição da Trama]]   
 2.2.1 [[Geração de opções|Geração de opções]]   
