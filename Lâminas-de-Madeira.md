@@ -1,5 +1,5 @@
-# Processo de Produção das Lâminas
-**Definição:**
+## Processo de Produção das Lâminas
+### Definição
 A lâmina de madeira é uma fina folha extraída do bloco da madeira maciça. Sua composição é 100% madeira, sustentada por sua própria fibra.
 A laminação não se constitui uma invenção moderna. Este processo produtivo de obtenção de lâminas de madeira, iniciou-se no Antigo Egito, há cerca de 3000 anos a.C., e se destinava à confecção de peças de mobiliário pertencentes aos reis e príncipes. A primeira máquina a produzir lâminas contínuas, por faqueamento de toras em torno desfolhador, surgiu em 1818; entretanto, nos Estados Unidos, existe uma patente de torno laminador de 1840 concedida a Dresser e, na França, outra, concedida a Garand, em 1844, neste processo, as toras possuíam, normalmente, 2m de comprimento e a velocidade de laminação situava-se na faixa de 4 a 5 m/min.
 
@@ -7,14 +7,16 @@ O processo de laminação passa por algumas fases, tendo início na preparação
 
 No torneamento a tora descascada é colocada em um torno rotativo onde as lâminas são produzidas por desenrolamento. Já a lâmina faqueada é a obtida a partir de uma tora inteira, da metade ou de um quarto da tora; esta é presa nos lados para que uma faca do mesmo comprimento seja aplicada sob pressão, produzindo assim fatias únicas.
 
-**Faqueação:** As lâminas de madeira são utilizadas para revestir painéis usados na fabricação de móveis e outros utensílios. Sua produção é feita a partir de um processo de faqueação, em que as toras são colocadas em um equipamento que as faz girar longitudinalmente contra um sistema de facas, de forma e operação variadas, e que retiram uma fina lâmina contínua da tora, com 1,0 mm de espessura, cujo comprimento e largura variam com as dimensões da tora processada. A faqueação tem como grande vantagem a manutenção das características estéticas originais da madeira, em termos de desenhos das fibras e coloração, em diferentes processos. Com isso, é possível, por meio do revestimento, dar a mesma aparência das fibras, veios e nós de qualquer madeira de lei, a um painel de MDF, Compensado ou Aglomerado, por exemplo.
+### Faqueação 
+As lâminas de madeira são utilizadas para revestir painéis usados na fabricação de móveis e outros utensílios. Sua produção é feita a partir de um processo de faqueação, em que as toras são colocadas em um equipamento que as faz girar longitudinalmente contra um sistema de facas, de forma e operação variadas, e que retiram uma fina lâmina contínua da tora, com 1,0 mm de espessura, cujo comprimento e largura variam com as dimensões da tora processada. A faqueação tem como grande vantagem a manutenção das características estéticas originais da madeira, em termos de desenhos das fibras e coloração, em diferentes processos. Com isso, é possível, por meio do revestimento, dar a mesma aparência das fibras, veios e nós de qualquer madeira de lei, a um painel de MDF, Compensado ou Aglomerado, por exemplo.
 
-**Desenrolo:** A medida em que a faca avança em direção ao centro da tora que está girando, ela remove uma lâmina cilíndrica de madeira durante cada volta completa. Durante o processo de laminação, a curvatura natural da lâmina é eliminada. Esse “alisamento” de lâmina, bem como o próprio processo de laminação, ocasionam o aparecimento de pequenas rachaduras na parte inferior da lâmina. Essas rachaduras são comumente denominadas “fendas de laminação”.
+### Desenrolo 
+A medida em que a faca avança em direção ao centro da tora que está girando, ela remove uma lâmina cilíndrica de madeira durante cada volta completa. Durante o processo de laminação, a curvatura natural da lâmina é eliminada. Esse “alisamento” de lâmina, bem como o próprio processo de laminação, ocasionam o aparecimento de pequenas rachaduras na parte inferior da lâmina. Essas rachaduras são comumente denominadas “fendas de laminação”.
 As partes de um torno desenrolador são projetadas e ajustadas, uma em relação à outra, de modo que a injuria na lâmina seja minimizada e que lâminas com grande uniformidade e exatidão dimensionais possam ser produzidas.
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/desenrolo.jpg)
 
-# Madeiras
+## Madeiras
 ### Angelim
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/Angelin.jpg)
 **Nome científico:** _Hymenolobium petraeum Ducke, Leguminosae._   
