@@ -1,6 +1,5 @@
 # Processo de Produção das Lâminas
 
-# Tipos de Lâminas
 
 # Madeiras
 ### Angelim
