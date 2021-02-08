@@ -71,7 +71,7 @@ A técnica da marchetaria é aplicada por Gastão às mais diversas superfícies
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/03/porta-retrato-web-2-131x150.jpg)
 
 # Linha Pop
-A Linha pop brinca com os ícones da cultura popular de consumo dos anos 70 e 80. Através de caixinhas coloridas estampadas em serigrafia o artesão traz de forma bem humorada
+A Linha pop brinca com os ícones da cultura popular de consumo dos anos 70 e 80. Através de caixinhas coloridas estampadas em serigrafia o artesão traz de forma bem humorada desde páginas de histórias em quadrinhos até reproduções de embalagens de produtos marcantes da época.   
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/Mentex-150x119.jpg)
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/chiclets-amarelo-700px-150x112.jpg)
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/dulcora1-150x107.jpg)
@@ -86,6 +86,25 @@ A Linha pop brinca com os ícones da cultura popular de consumo dos anos 70 e 80
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/sonho-grande-150x150.jpg)
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/baralho-rei-150x150.jpg)
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/baralho-rainha-150x150.jpg)
+
+# Brindes
+Além das produções autorais, outra frente de atuação do Lapispau é a representação comercial por meio de brindes e presentes corporativos, tendo entre seu portfólio trabalhos feitos para clientes como Embratel, Montcalm, Hidroplan, entre outros.   
+![](https://www.lapispau.com.br/wp-content/uploads/2014/03/brinde_imob_residencia-150x110.jpg)
+![](https://www.lapispau.com.br/wp-content/uploads/2014/03/DSC_0015web-150x100.jpg)
+![](https://www.lapispau.com.br/wp-content/uploads/2014/03/DSC_0008-web-150x122.jpg)
+![](https://www.lapispau.com.br/wp-content/uploads/2014/03/DSC_0011-web-150x100.jpg)
+![](https://www.lapispau.com.br/wp-content/uploads/2014/03/brinde_embratel-150x142.jpg)
+![](https://www.lapispau.com.br/wp-content/uploads/2014/03/DSC_0033-web-150x145.jpg)
+![](https://www.lapispau.com.br/wp-content/uploads/2014/03/DSC_0817-web-150x117.jpg)
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
 ![]()
 ![]()
 ![]()
