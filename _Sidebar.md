@@ -6,7 +6,7 @@
 
 1.2 [[Gastão Debreix | Gastão Debreix]]   
 1.2.1 [[Tramas|Tramas]]   
-1.2.2 [[Ateliê Lápis Pau|Ateliê Lápis Pau]]  
+1.2.2 [[Atelier e Marcenaria Lapispau|Atelier e Marcenaria Lapispau]]  
 
 1.3 [[Aleatoriedade | Aleatoriedade]]   
 
