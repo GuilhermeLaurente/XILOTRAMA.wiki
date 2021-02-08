@@ -1,5 +1,6 @@
 
-
+> " Design de Superfície é todo design bidimensional que não tenha comprometimento com o Design Gráfico. A ênfase não necessariamente deve ser na repetição. Se tu projetares uma parede, um projeto qualquer de mural, pode ser um trabalho artístico ou de Design de Superfície. A diferença, para mim, está na autoria. Se tiver sido projetada por um artista, seu produto será artístico, se o autor tiver sido um designer, o resultado será um design."   
+Renata Rubim, designer gaúcha
 
 
 https://www.theartleague.org/blog/2015/04/02/what-is-surface-design-its-all-around-you/
