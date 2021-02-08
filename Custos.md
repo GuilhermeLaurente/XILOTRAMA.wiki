@@ -1,4 +1,4 @@
-Para a execução das tramas em marchetaria foi necessário comprar as lâminas de madeira natural via internet, as placas de MDF em lojas de artesanato e o corte a laser em uma empresa de brindes personalizados, ambos em Bauru.
+Para a execução das tramas em marchetaria foi necessário comprar as lâminas de madeira natural via internet, já as placas de MDF em lojas de artesanato e o corte a laser em uma empresa de brindes personalizados, ambos em Bauru.
 
 ```
 Quantidade | Descrição                                           | Preço Unitário (R$) | Preço Total (R$) |
