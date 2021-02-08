@@ -2,7 +2,12 @@ A evolução das artes visuais sempre esteve intimamente relacionado ao avanço 
 
 O projeto Xilotrama propõe unir a técnica milenar da marchetaria aos processos de fabricação digital provenientes do século XXI, em especial o corte a laser, com o objetivo de expandir as possibilidades e aplicações dessas técnicas.
 
-Sendo assim, afim de verificar a viabilidade da técnica proposta, 
+Sendo assim, afim de verificar a viabilidade da técnica proposta, optou-se por aplica-la aos trabalhos do poeta e artista Gastão Debreix denominados por ele como Tramas. Esta escolha baseou-se nos seguintes motivos:
+* A natureza das tramas de transitar em diversos meios, técnicas e substratos   
+
+* A complexidade e aleatoriedade das formas que compõe as tramas   
+
+* A relação da técnica de marchetaria com a jornada pessoal e artística de Gastão Debreix   
 
 
 
