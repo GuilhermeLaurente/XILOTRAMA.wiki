@@ -4,9 +4,9 @@ O projeto Xilotrama propõe unir a técnica milenar da marchetaria aos processos
 
 Sendo assim, afim de verificar a viabilidade da técnica proposta, optou-se por aplica-la aos trabalhos do poeta e artista Gastão Debreix denominados por ele como Tramas. Esta escolha baseou-se nos seguintes motivos:
 * A natureza das tramas de transitar em diversos meios, técnicas e substratos   
-
+De páginas de jornais a latas de tinta, de tintas produzidas a partir de materiais orgânicos como serragem, terra e carvão até tintas spray. De técnicas artesanais ao graffiti, passando pela serigrafia. As tramas já foram reproduzidas pelo artista das mais diversas maneiras, sendo esta uma característica do trabalho exploratório que envolve o processo criativo e de produção das mesmas. Sendo assim torna-se relevante a reprodução desta tramas em um novo substrato através de uma nova técnica.
 * A complexidade e aleatoriedade das formas que compõe as tramas   
-
+As partes de letras, ruídos visuais e retículas que compõe as tramas são obtidas de pequenos recortes de materiais impressos que quando ampliados geram módulos quadrados de imagens fragmentadas. Esta origem somada as sobreposição de camadas e aleatoriedade 
 * A relação da técnica de marchetaria com a jornada pessoal e artística de Gastão Debreix   
 
 
