@@ -33,5 +33,5 @@ Xadrez Cidade
 Mesa Ralo Rato
 1996
 ```
-
-![](https://www.lapispau.com.br/wp-content/uploads/2014/03/porta-retrato-web-2-131x150.jpg)
+![](https://www.lapispau.com.br/wp-content/uploads/2014/02/xadrez-cidade-300x201.jpg)
+![](https://www.lapispau.com.br/wp-content/uploads/2014/02/3d-frente-700px-150x150.jpg)
