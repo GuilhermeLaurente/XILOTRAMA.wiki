@@ -1,3 +1,5 @@
+Ainda hoje Gastão Debreix mantém o ofício herdado de seu pai, comercializando suas produções em madeira unindo técnicas de marcenaria, marchetaria e serigrafia através do Atelier e Marcenaria Lapispau. Na oficina montada em sua própria residência o artista cria obras de arte, objetos de design, jogos, quebra-cabeças, utilizando como matéria prima principal os mais diversos tipos de madeiras.
+
 > No Ateliê Lapispau, a imbuia, o marfim, a peroba rosa e a cerejeira ganham uma segunda vida, o que contribui para a preservação das florestas.
 
 ![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/3x4-face-perfil.jpg)
