@@ -34,7 +34,7 @@ Mesa Ralo Rato
 1996
 ```
 # Jogos
-Uma das áreas de atuação do atelier são os jogos. Com encaixes precisos e acabamento refinado os objetos lúdicos são um convite para o toque e interação com os blocos e peças de madeira, resgatando jogos, brincadeiras e quebra-cabeças tradicionais de diversas culturas.
+Uma das áreas de atuação do atelier são os jogos. Com encaixes precisos e acabamento refinado os objetos lúdicos são um convite para o toque e interação com os blocos e peças de madeira, resgatando jogos, brincadeiras e quebra-cabeças tradicionais de diversas culturas.   
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/xadrez-cidade-300x201.jpg)
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/3d-frente-700px-150x150.jpg)
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/xiloteca_04571-300x225.jpg)
@@ -58,7 +58,7 @@ Uma das áreas de atuação do atelier são os jogos. Com encaixes precisos e ac
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/acrobata-1-150x150.jpg)
 
 # Objetos
-A técnica da marchetaria é aplicada por Gastão às mais diversas superfícies, criando peças de design único desde objetos de decoração até utensílios de uso cotidiano.
+A técnica da marchetaria é aplicada por Gastão às mais diversas superfícies, criando peças de design único desde objetos de decoração até utensílios de uso cotidiano.   
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/portacartao_caneta-150x86.jpg)
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/caixa-retalhos-quadrada-150x112.jpg)
 ![](https://www.lapispau.com.br/wp-content/uploads/2014/02/Super-caixa-2-150x104.jpg)
