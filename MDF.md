@@ -10,7 +10,7 @@ Sua característica principal é sua grande estabilidade dimensional e excepcion
 O fato de serem maleáveis faz com que as placas de MDF aceita vários tipos de intervenções podendo ser cortadas, lixadas, pregadas, perfuradas, entalhadas, coladas, parafusadas além de possibilitarem processos de corte e gravação a laser ou via router CNC.  Essa característica faz com que o MDF apresente vantagem sobre os outros tipos de placas como o OSB e o MDP por exemplo, já que esses materiais só oferecem a possibilidade de cortes retos. É um material barato sendo uma ótima alternativa ao uso da madeira. 
 
 
-### Vantagens dos painéis de MDF em relação a madeira sólida
+### Vantagens de chapas de MDF em relação a madeira sólida
 Possibilidade de adicionar outras dimensões dos painéis não estritamente relacionadas às dimensões das árvores. Pode-se agregar valor a materiais de baixa aceitação como resíduos de serrarias e desbastes. Possibilidade de eliminar muitos defeitos provenientes da anatomia da árvore como nós, medulas, desvios da grã, conferindo ao produto final homogeneidade muito maior que a encontrada na madeira serrada.
 Pode-se ainda, pela especificação da densidade, controlar a maioria das propriedades e adicionando produtos específicos, aumentar a resistência dos painéis ao fogo e à biodeterioração.   
 Pode-se encontrar as placas de MDF no mercado com a superfície in natura ou com uma ou ambas as faces revestidas em fórmica, lâminas de PVC ou com papéis decorativos como o finish foil (FF), baixa pressão (BP) e o alta pressão (AP). Cada um deles possui um nível de resistência sendo o AP o que oferece maior resistência protegendo a peça contra a umidade, impactos, altas temperaturas e abrasão. 
