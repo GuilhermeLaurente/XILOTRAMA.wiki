@@ -2,10 +2,10 @@ Fabricação digital, ou prototipagem rápida, consiste em produzir, por meio de
 
 ## Vantagens dos processos de fabricação digital
 
-*podem ser infinitamente copiadas e distribuídas, sem perder qualidade
-*evitar gastos de transporte e armazenamento
-*é extremamente fácil testar várias alterações a um design
-*perceber questões de tamanho, ergonomia, estética, etc
+* Podem ser infinitamente copiadas e distribuídas, sem perder qualidade
+* Evitam gastos de transporte e armazenamento
+* Permite alterações de design a cada nova cópia
+* Possibilitam a percepção física de questões como tamanho, ergonomia, estética, etc...
 
 
 
