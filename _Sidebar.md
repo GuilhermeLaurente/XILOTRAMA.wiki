@@ -8,7 +8,7 @@
 1.2.1 [[Tramas|Tramas]]   
 1.2.2 [[Atelier e Marcenaria Lapispau|Atelier e Marcenaria Lapispau]]  
 
-1.3 [[Aleatoriedade | Aleatoriedade]]   
+1.3 [[Design Generativo | Design Generativo]]   
 
 1.4 [[Surface Design | Surface Design]]   
 
