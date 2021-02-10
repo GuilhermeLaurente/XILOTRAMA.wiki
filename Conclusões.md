@@ -6,8 +6,6 @@ Após a finalização de todos processos obteve-se como resultado 12 módulos de
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/cena_2.jpeg)
 
-![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/final_1.jpeg)
-
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/final_2.jpeg)
 
 ![]()
