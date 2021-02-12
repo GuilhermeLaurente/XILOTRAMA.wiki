@@ -10,3 +10,9 @@ O corte a laser é um processo de separação térmica, amplamente utilizado no 
 * **Plástico:** Acrilonitrila butadieno estireno (ABS), acrílico/PMMA, borracha, poliamida (PA), polibutileno tereftalato (PBT), policarbonato (PC), polietileno (PE), poliéster (PES),politereftalato de etileno (PET), polimida (PI), polipropileno (PP), polisulfeto de p-fenileno (PPS), poliestireno (PS), poliuretano (PUR), espumas sem PVC.
 * **Metais:** Metais com espessura de até 0,5 mm
 * **Diversos:** Madeira, papel branco, papel colorido, alimentos, couro, tecido, cartão, cortiça.
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Colagem-e-ajuste)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Corte-Laser)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Prepara%C3%A7%C3%A3o-dos-arquivos)   
