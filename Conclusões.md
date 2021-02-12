@@ -29,3 +29,9 @@ Conclui-se então que a união da tecnologia das máquinas de corte a laser com 
 ![]()
 
 ![]()
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Custos)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Conclus%C3%B5es)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Refer%C3%AAncias)   
