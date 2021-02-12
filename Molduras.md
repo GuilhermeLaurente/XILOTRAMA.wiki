@@ -13,3 +13,9 @@ O passo seguinte para o acabamento das laterais do quadro de trama colado no MDF
 ![]()
 
 ![]()
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Colagem)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Molduras)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Acabamento-superficial)   
