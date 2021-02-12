@@ -23,3 +23,10 @@ Com trama definida e as peças coladas em suas devidas posições, foi passada o
 ![]()
 
 ![]()
+
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Montagem)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Colagem)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Molduras)   
