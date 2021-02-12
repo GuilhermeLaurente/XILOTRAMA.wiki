@@ -78,5 +78,3 @@ As partes de um torno desenrolador são projetadas e ajustadas, uma em relação
 **Características:**  A coloração púrpura intensa aparece depois de um tempo que árvore é cortada. Dependendo da exposição ao sol, a madeira vai ficando mais amarronzada com o passar dos anos. Por isso, é possível encontrar a madeira roxinho em uma grande variação de tonalidades. A aplicação de vernizes especiais pode impedir essa mudança de cor. Além de alta densidade e força possui excelente resistência a pragas e umidade.   
    
 
-fontes:   
-https://www.ipt.br/consultas_online/informacoes_sobre_madeira
