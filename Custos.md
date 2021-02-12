@@ -17,3 +17,10 @@ Quantidade | Descrição                                           | Preço Unit
 Como pode ser observado no gráfico a seguir, quase metade dos custos (48%) refere-se ao serviço de corte a laser enquanto as lâminas de madeira e as chapas de MDF somam 41% dos custos totais do projeto, além da parcela destinada ao frete dos produtos comprados via internet.   
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/grafico_custos.jpeg)
+
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Acabamento-superficial)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Custos)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Conclus%C3%B5es)   
