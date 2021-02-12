@@ -11,3 +11,10 @@ O próximo passo foi posicionar a lamina de madeira e o MDF uma contra a outra, 
 
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/colagem_laminas_7.jpeg)
+
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Marchetaria)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Colagem-e-ajuste)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Corte-Laser)   
