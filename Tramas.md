@@ -33,3 +33,9 @@ cinza, tijolos, cerâmicas maceradas e tinta vinílica sobre tela – 2011
 e terra sobre tecido colado em papel – 2002
 tiragem: 1/1     
 ```
+
+***
+
+[anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix)   
+[voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Tramas)      
+[próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Atelier-e-Marcenaria-Lapispau)   
