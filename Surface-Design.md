@@ -22,9 +22,3 @@ Em papelaria podem ser criadas estampas e texturas para papéis de parede, de pr
 ### Cerâmica
 
 A área da cerâmica compreende criações de padronagens, formas e texturas para revestimentos de pisos e paredes (ladrilhos, azulejos, etc.) e também decoração de louças.
-
-https://www.theartleague.org/blog/2015/04/02/what-is-surface-design-its-all-around-you/
-
-https://shannonmcnab.com/blog/2016/8/2/what-is-surface-design
-
-https://robinsprong.com/what-is-surface-design/
