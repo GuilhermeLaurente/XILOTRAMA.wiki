@@ -40,4 +40,4 @@
 
 ### 3 [[Conclusões|Conclusões]]      
 
-### 4 [[Referêcias|Referêcias]]    
+### 4 [[Referências|Referências]]    
