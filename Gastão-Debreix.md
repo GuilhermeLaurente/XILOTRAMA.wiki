@@ -43,6 +43,6 @@ Unesp Bauru, 1992
 
 ***
 
-[anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Introdu%C3%A7%C3%A3o)   
-[voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix)      
-[próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Tramas)   
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Introdu%C3%A7%C3%A3o)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Tramas)   
