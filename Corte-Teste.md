@@ -27,3 +27,9 @@ Então foi executado o corte de um dos módulos da trama em um MDF de 15x15 com 
 ![]()
 
 ![]()
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Prepara%C3%A7%C3%A3o-dos-arquivos)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Corte-Teste)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Corte-Final)   
