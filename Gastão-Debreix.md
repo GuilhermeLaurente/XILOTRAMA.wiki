@@ -13,7 +13,7 @@ Ao final da faculdade, já morando em Bauru, o artista já lecionava na UNESP e 
 > Do verbal ao não-verbal: um fazedor que transita entre os muitos códigos, um poeta, como se diria lá pelos idos de 70, intersemiótico.   
 > Omar Khouri sobre Gastão Debreix
 
-Gastão participou de diversas exposições e mostras, não somente no Brasil como também Estados Unidos, Hungria, Coréia do Sul e Alemanha, sendo que a última delas ocorreu de 14 de maio a 14 de junho na galeria virgilio em São Paulo, onde o artista pôde expor as diversas fases em seus mais de 30 anos de carreira artística.
+Gastão participou de diversas exposições e mostras, não somente no Brasil como também Estados Unidos, Hungria, Coréia do Sul e Alemanha, sendo que a última delas ocorreu de 14 de maio a 14 de junho na Galeria Virgilio em São Paulo, onde o artista pôde expor as diversas fases em seus mais de 30 anos de carreira artística.
 
 **Formação:**   
 Educação artística, habilitação em Artes Plásticas.   
