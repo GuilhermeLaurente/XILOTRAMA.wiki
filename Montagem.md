@@ -13,3 +13,9 @@ Com as placas já cortadas conforme o projeto, foi iniciado a fase de montagem d
 ![]()
 
 ![]()
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Corte-Final)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Montagem)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Colagem)   
