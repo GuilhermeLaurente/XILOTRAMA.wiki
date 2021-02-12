@@ -10,6 +10,7 @@ As partes de letras, ruídos visuais e retículas que compõe as tramas são obt
 * **A relação do projeto com a jornada artística de Gastão Debreix**   
 Além de propor uma inovação técnica, o projeto Xilotrama pretende unir duas áreas de atuação completamente distintas que marcam a trajetória do poeta e artista Gastão Debreix: a marchetaria e as tramas, com a intenção de contribuir para a valorização da produção artística de Bauru-SP.
 
+***
 
-^^^ _voltar ao topo:_ [[Introdução|Introdução]]
---> [_próximo_](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix) 1.2 Gastão Debreix
+[_^^^ voltar ao topo_](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Introdu%C3%A7%C3%A3o)   
+[_--> 1.2 Gastão Debreix_](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix)
