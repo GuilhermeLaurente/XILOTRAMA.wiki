@@ -32,12 +32,12 @@ As partes de um torno desenrolador são projetadas e ajustadas, uma em relação
 **Características:** Madeira de cerne e alburno distintos pela cor, cerne castanho-claro-amarelado, pode apresentar manchas e estrias enegrecidas; superfície lustrosa, densidade baixa, grã direita e textura média. Fácil de serrar, aplainar e colar. Proporciona superfície de acabamento lisa.    
 
 
-### Imbuia
+### Imbúia
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/Imbuia.jpg)
 **Nome científico:** _Ocotea porosa (Nees & C. Mart.) Barroso, Lauraceae._      
 **Outros nomes populares:** canela-imbuia, embuia, imbuia-amarela, imbuia-brazina, imbuia-clara, imbuia-parda, imbuia-rajada.      
 **Ocorrência:** Paraná, Rio Grande do Sul, Santa Catarina.      
-**Características:** Nas árvores novas, apresenta coloração acinzentada e fissuras leves. Já nas adultas, as fissuras são profundas, ocasionando mascas côncavas. Madeira considerada boa, moderadamente pesada, dura, com coloração de cerne variável e textura média. Sua resistência mecânica também é média, com retratabilidade volumétrica baixa e boa maleabilidade. A trabalhabilidade da madeira e uma de suas vantagens, sendo facilmente serrada e com boa aceitação para o manuseio de máquinas. Além de proporcionas acabamento de qualidade e receber bem pintura e verniz.   
+**Características:** Nas árvores novas, apresenta coloração acinzentada e fissuras leves. Já nas adultas, as fissuras são profundas, ocasionando mascas côncavas. Madeira considerada boa, moderadamente pesada, dura, com coloração de cerne variável e textura média. Sua resistência mecânica também é média, com retratabilidade volumétrica baixa e boa maleabilidade. A trabalhabilidade da madeira é uma de suas vantagens, sendo facilmente serrada e com boa aceitação para o manuseio de máquinas. Além de proporcionar acabamento de qualidade e receber bem pintura e verniz.   
 
 ### Jequitibá
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/Jequitiba.jpg)
