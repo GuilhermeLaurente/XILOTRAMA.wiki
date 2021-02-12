@@ -7,7 +7,7 @@ Segundo Evelise Anicet Rüthschilling, precursora da área, o design de superfí
 
 Com a crescente valorização do surface design, a superfície deixou de ser apenas um revestimento para tornar-se um objeto, de igual importância, ou ainda superior ao local em que está inserida.
 
-## Aréas de aplicação
+## Áreas de aplicação
 
 O design de superfície pode ser aplicado em qualquer superfície existente: têxtil, cerâmica, papelaria, decoração e o que mais houver. Existem ainda os materiais sintéticos, como o plástico, a borracha e a fórmica, para os quais também podem ser criadas estampas ou texturas.
 
