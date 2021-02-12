@@ -17,3 +17,9 @@ Com a fase de colagem das tramas executadas, o próximo passo foi o acabamento s
 ![]()
 
 ![]()
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Molduras)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Acabamento-superficial)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Custos)   
