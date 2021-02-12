@@ -22,3 +22,9 @@ Em papelaria podem ser criadas estampas e texturas para papéis de parede, de pr
 ### Cerâmica
 
 A área da cerâmica compreende criações de padronagens, formas e texturas para revestimentos de pisos e paredes (ladrilhos, azulejos, etc.) e também decoração de louças.
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Design-Generativo)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Surface-Design)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Processos-de-fabrica%C3%A7%C3%A3o-digital)   
