@@ -12,7 +12,7 @@ O tempo necessário para a etapa de corte é significativamente menor com o cort
    * **Precisão**   
 A máquina de corte a laser executa movimentos precisos, atingindo assim resultados extremamente semelhantes aos previstos em tela. Ou seja, os cortes reproduzem exatamente o que foi desenhado nos arquivos digitais permitindo que as peças se encaixem perfeitamente na etapa de montagem.
    * **Menos erros**   
-Seguindo todas as etapas de preparação dos arquivos, torna-se improvável qualquer tipo de erro durante a etapa de corte. Isso faz com que haja muito pouco ou quase nenhum desperdício de material, tendo em vista que todas peças são aproveitadas na fase de montagem.
+Seguindo todas as etapas de preparação dos arquivos, torna-se improvável qualquer tipo de erro durante a etapa de corte. Isso faz com que haja muito pouco ou quase nenhum desperdício de material, tendo em vista que todas as peças são aproveitadas na fase de montagem.
    * **Complexidade dos cortes e encaixes**   
 Todos os fatores acima citados contribuem para que a marchetaria via corte laser ofereça a opção de produzir peças e obras com alto nível de complexidade com relação as formas e desenhos representados.
 
