@@ -12,5 +12,4 @@ Além de propor uma inovação técnica, o projeto Xilotrama pretende unir duas 
 
 ***
 
-[_^^^ voltar ao topo_](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Introdu%C3%A7%C3%A3o)   
-[_--> 1.2 Gastão Debreix_](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix)
+[_^^^ voltar ao topo_](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Introdu%C3%A7%C3%A3o)[_ --> 1.2 Gastão Debreix_](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix)
