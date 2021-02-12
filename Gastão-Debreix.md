@@ -40,3 +40,9 @@ Unesp Bauru, 1992
 * Individual – Gravura, Objeto, Pintura – 12/9 a 30/11/1997, Ópera Chopp, Bauru, SP.   
 * Individual – Galeria Angelina W. Messenberg – 27/10 a 10/11/2000, Centro Cultural de Bauru, SP.   
 * Revista Artéria 9 . São Paulo: Nomuque edições. Segundo semestre de 2007.   
+
+***
+
+[anterior[(https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Introdu%C3%A7%C3%A3o)
+[voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix)   
+[próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Tramas)
