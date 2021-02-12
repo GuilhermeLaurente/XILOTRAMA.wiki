@@ -36,6 +36,6 @@ tiragem: 1/1
 
 ***
 
-[anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix)   
-[voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Tramas)      
-[próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Atelier-e-Marcenaria-Lapispau)   
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gast%C3%A3o-Debreix)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Tramas)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Atelier-e-Marcenaria-Lapispau)   
