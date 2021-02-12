@@ -16,3 +16,8 @@ No campo da indústria, onde a complexidade dos projetos aumenta em função da 
 
 O projeto Xilotrama faz uso do design generativo para simular o processo de criação das tramas de Gastão Debreix. Ou seja, a partir de combinações aleatórias e limitadas por parâmetros pré-determinados, são geradas infinitas possibilidades a serem selecionadas buscando a maior similaridade possível entre as tramas geradas pelo algoritmo e aquelas produzidas pelo artista. Esse processo se faz possível tendo em vista o caráter aleatório e caótico das tramas originais que este projeto propõe reproduzir.
 
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Atelier-e-Marcenaria-Lapispau)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Design-Generativo)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Surface-Design)   
