@@ -35,3 +35,9 @@ Na última fase de seleção foram escolhidas as tramas que mais se assemelham c
 
 `Composição com as tramas selecionadas.`
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/xilotrama_selecionada.jpg)
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gera%C3%A7%C3%A3o-de-op%C3%A7%C3%B5es)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Sele%C3%A7%C3%A3o-das-Tramas)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Marchetaria)   
