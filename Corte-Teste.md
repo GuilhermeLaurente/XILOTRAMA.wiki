@@ -12,7 +12,7 @@ Sendo assim foi feito um corte quadrado de 16x16 cm de lado para servir de gabar
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/corte_registro.jpeg)
 
-Então foi executado o corte de um dos módulos da trama em um MDF de 15x15 com três lâminas de madeira de diferentes densidades e espessuras (Imbuia, Louro Faia e Marfim) com o objetivo de observar a atuação do laser nestas 3 situações. Após todos cortes foi possível perceber que a potência e velocidade configuradas foram suficientes para cortar o material além de não haver diferença significativa entre os 3 casos testados. Dessa forma definiu-se que seria usada a mesma configuração de máquina em todos os cortes a seguir.
+Então foram executados os cortes de um dos módulos da trama em um MDF de 15x15 com três lâminas de madeira de diferentes densidades e espessuras (Imbuia, Louro Faia e Marfim) com o objetivo de observar a atuação do laser nestas 3 situações. Após todos cortes foi possível perceber que a potência e velocidade configuradas foram suficientes para cortar o material além de não haver diferença significativa entre os 3 casos testados. Dessa forma definiu-se que seria usada a mesma configuração de máquina em todos os cortes a seguir.
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/corte_teste_1.jpeg)
 
