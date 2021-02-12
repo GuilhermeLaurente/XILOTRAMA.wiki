@@ -114,6 +114,6 @@ Além das produções autorais, outra frente de atuação do Lapispau é a repre
 
 ***
 
-**<**[anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Tramas)   
-**^**[voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Atelier-e-Marcenaria-Lapispau)      
-**>**[próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Design-Generativo)   
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Tramas)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Atelier-e-Marcenaria-Lapispau)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Design-Generativo)   
