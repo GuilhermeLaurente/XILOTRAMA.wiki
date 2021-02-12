@@ -25,7 +25,3 @@ Recorte simultâneo das partes a serem montadas.
 Recorte separado das partes a serem montadas e embutidas.
 
 ***
-
-fontes:   
-[Arte e técnica da marchetaria aplicada no design de mobiliário contemporâneo](https://datjournal.anhembi.br/dat/article/view/55/47)   
-[https://pt.wikipedia.org/wiki/Marchetaria](https://pt.wikipedia.org/wiki/Marchetaria)
