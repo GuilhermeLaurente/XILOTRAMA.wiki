@@ -15,7 +15,21 @@ de programação no design" por Anderson Koyama Vieira](https://www.fau.usp.br/f
 
 ["Co-criação entre humanos e computadores: as possibilidades do design generativo" por Matheus de Souza ](https://designculture.com.br/co-criacao-entre-humanos-e-computadores-as-possibilidades-do-design-generativo)
 
-[]()
+[Site oficial do artista Gastão Debreix](https://www.gastaodebreix.com.br/)
+
+[Site do Atelier e Marcenaria Lapispau](https://www.lapispau.com.br/)
+
+["What is Surface Design?" por Robin Sprong](https://robinsprong.com/what-is-surface-design/)
+
+["Fabricação Digital" por 4DB UFABC](https://pesquisa.ufabc.edu.br/4db/our-services/fabricacao-digital/#:~:text=Tamb%C3%A9m%20conhecida%20como%20prototipagem%20r%C3%A1pida,e%20adaptabilidade%20do%20produto%2C%20evitar)
+
+["Entendendo os processos de fabricação digital" por João Rocha](https://site.designoteca.com/2012/01/20/fabricacao-digital/)
+
+["Fabricação digital: sistematização metodológica para o desenvolvimento de artefatos com ênfase em sustentabilidade ambiental" por Alexandre Monteiro de Barros](https://www.lume.ufrgs.br/bitstream/handle/10183/36350/000795305.pdf?sequence=1)
+
+["Design de superfície e complexidade: investigação do design de padrões generativos e o uso de algoritmos computacionais" por Mariana Araujo Laranjeira](https://repositorio.unesp.br/handle/11449/190906?show=full)
+
+["Design Generativo de Superfícies: Uma análise do uso de programação para o desenvolvimento de estamparia" por Mariana Araujo Laranjeira](https://www.redalyc.org/jatsRepo/5140/514055845001/html/index.html)
 
 []()
 
@@ -23,19 +37,10 @@ de programação no design" por Anderson Koyama Vieira](https://www.fau.usp.br/f
 
 []()
 
-
-[]()
-
-
 []()
 
 []()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
+
 []()
 []()
 []()
