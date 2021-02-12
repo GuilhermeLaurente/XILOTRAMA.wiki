@@ -1,5 +1,3 @@
-![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/final_3.jpeg)
-
 Após a finalização de todos processos obteve-se 12 módulos de tramas distintos, compostos em 5 quadros de forma que permite-se observar que:
 
 * **Reprodução das Tramas**   
@@ -20,10 +18,9 @@ Todos os fatores acima citados contribuem para que a marchetaria via corte laser
 
 Conclui-se então que a união da tecnologia das máquinas de corte a laser com a tradição da técnica artesanal da marchetaria foi plenamente capaz de reproduzir as tramas selecionadas por meio de um algoritmo generativo que simulou de forma satisfatória as obras originais do artista Gastão Debreix.
   
+![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/final_3.jpeg)
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/cena_1.jpeg)
-
-![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/cena_2.jpeg)
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/final_2.jpeg)
 
