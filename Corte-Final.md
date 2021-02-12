@@ -19,3 +19,9 @@ Foram então executados o corte de cada módulo em três tipos de madeira difere
 ![]()
 
 ![]()
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Corte-Teste)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Corte-Final)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Montagem)   
