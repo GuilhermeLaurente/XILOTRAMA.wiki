@@ -62,3 +62,9 @@ Um dos fatores responsáveis pelo efeito obtido pelo artista é a sobreposição
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/tramas_camadas.gif)
 
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Defini%C3%A7%C3%A3o-da-Trama)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Gera%C3%A7%C3%A3o-de-op%C3%A7%C3%B5es)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Sele%C3%A7%C3%A3o-das-Tramas)   
