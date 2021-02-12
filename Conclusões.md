@@ -1,6 +1,8 @@
-Após a finalização de todos processos obteve-se como resultado 12 módulos de tramas distintos, compostos em 5 quadros de forma que permite-se concluir que:
+Após a finalização de todos processos obteve-se 12 módulos de tramas distintos, compostos em 5 quadros de forma que permite-se concluir que:
 
-* Técninca
+* Viabilidade da técnica proposta 
+A técnica proposta apresenta resultados excelentes, com cortes rápidos e extremamente precisos e consequentemente encaixes perfeitos entre as peças, o corte a laser mostra-se uma ótima opção para reproduzir a técnica milenar da marchetaria. De forma que a inclusão de tecnologias CNC (_computer numerical control_) às práticas artesanais da marchetaria traz como vantagens: maior
+
 * Tramas
 
 ![](https://github.com/GuilhermeLaurente/XILOTRAMA/blob/main/final_3.jpeg)
