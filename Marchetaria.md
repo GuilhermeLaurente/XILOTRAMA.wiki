@@ -24,4 +24,9 @@ Recorte simultâneo das partes a serem montadas.
 * **Procéde classique ou element par element**   
 Recorte separado das partes a serem montadas e embutidas.
 
+
 ***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Sele%C3%A7%C3%A3o-das-Tramas)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Marchetaria)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Colagem-e-ajuste)   
