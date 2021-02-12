@@ -9,3 +9,8 @@ Vetores antes (preto) e depois (colorido) de serem preparados para o corte.
 Sendo que nos vetores coloridos, a cor verde representa os primeiros cortes,     
 a cor amarela os cortes seguintes e a cor vermelha os últimos cortes.
 ```
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Corte-Laser)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Prepara%C3%A7%C3%A3o-dos-arquivos)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Corte-Teste)   
