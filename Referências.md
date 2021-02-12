@@ -1,5 +1,11 @@
 [Gastão Debreix: Razão e Sensibilidade](https://issuu.com/angulodesign/docs/debreix)
 
+[Site oficial do artista Gastão Debreix](https://www.gastaodebreix.com.br/)
+
+[Site do Atelier e Marcenaria Lapispau](https://www.lapispau.com.br/)
+
+***
+
 [Site oficial Processing3](https://processing.org/)
 
 ["A evolução tecnológica da arte" por Cristina Jacó](https://imasters.com.br/design-ux/a-evolucao-tecnologica-da-arte)
@@ -14,10 +20,6 @@
 de programação no design" por Anderson Koyama Vieira](https://www.fau.usp.br/fauforma/2015/assets/anderson_vieira.pdf)
 
 ["Co-criação entre humanos e computadores: as possibilidades do design generativo" por Matheus de Souza ](https://designculture.com.br/co-criacao-entre-humanos-e-computadores-as-possibilidades-do-design-generativo)
-
-[Site oficial do artista Gastão Debreix](https://www.gastaodebreix.com.br/)
-
-[Site do Atelier e Marcenaria Lapispau](https://www.lapispau.com.br/)
 
 ["What is Surface Design?" por Robin Sprong](https://robinsprong.com/what-is-surface-design/)
 
@@ -37,7 +39,7 @@ de programação no design" por Anderson Koyama Vieira](https://www.fau.usp.br/f
 
 [Verbete "Marchetaria" na Wikipédia](https://pt.wikipedia.org/wiki/Marchetaria)
 
-[]()
+[" A produção de lâminas de madeira por desenrolamento" por Otto Suchsland e Ivaldo P. Jankowsky](https://www.ipef.br/publicacoes/ctecnica/nr033.pdf)
 
 []()
 
