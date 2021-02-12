@@ -15,3 +15,9 @@ Possibilidade de adicionar outras dimensões dos painéis não estritamente rela
 Pode-se ainda, pela especificação da densidade, controlar a maioria das propriedades e adicionando produtos específicos, aumentar a resistência dos painéis ao fogo e à biodeterioração.   
 Pode-se encontrar as placas de MDF no mercado com a superfície in natura ou com uma ou ambas as faces revestidas em fórmica, lâminas de PVC ou com papéis decorativos como o finish foil (FF), baixa pressão (BP) e o alta pressão (AP). Cada um deles possui um nível de resistência sendo o AP o que oferece maior resistência protegendo a peça contra a umidade, impactos, altas temperaturas e abrasão. 
 A espessura das placas no mercado variam entre 3 e 30mm e a medida mais encontrada é de 2,75 x 1,83 m.
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/L%C3%A2minas-de-Madeira)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/MDF)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Defini%C3%A7%C3%A3o-da-Trama)   
