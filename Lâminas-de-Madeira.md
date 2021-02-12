@@ -78,3 +78,10 @@ As partes de um torno desenrolador são projetadas e ajustadas, uma em relação
 **Características:**  A coloração púrpura intensa aparece depois de um tempo que árvore é cortada. Dependendo da exposição ao sol, a madeira vai ficando mais amarronzada com o passar dos anos. Por isso, é possível encontrar a madeira roxinho em uma grande variação de tonalidades. A aplicação de vernizes especiais pode impedir essa mudança de cor. Além de alta densidade e força possui excelente resistência a pragas e umidade.   
    
 
+
+
+***
+
+**<** [anterior](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/Processos-de-fabrica%C3%A7%C3%A3o-digital)   
+**^** [voltar ao topo](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/L%C3%A2minas-de-Madeira)      
+**>** [próxima](https://github.com/GuilhermeLaurente/XILOTRAMA/wiki/MDF)   
