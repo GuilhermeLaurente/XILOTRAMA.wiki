@@ -31,7 +31,11 @@ de programação no design" por Anderson Koyama Vieira](https://www.fau.usp.br/f
 
 ["Design Generativo de Superfícies: Uma análise do uso de programação para o desenvolvimento de estamparia" por Mariana Araujo Laranjeira](https://www.redalyc.org/jatsRepo/5140/514055845001/html/index.html)
 
-[]()
+[Informações sobre Madeiras - Instituto de Pesquisas Tecnológicas](https://www.ipt.br/consultas_online/informacoes_sobre_madeira)
+   
+["Arte e técnica da marchetaria aplicada no design de mobiliário contemporâneo" por Ardalla Z. Vieira, Danieli M. Nejeliski e Fernanda C. Rigo](https://datjournal.anhembi.br/dat/article/view/55/47)   
+
+[Verbete "Marchetaria" na Wikipédia](https://pt.wikipedia.org/wiki/Marchetaria)
 
 []()
 
